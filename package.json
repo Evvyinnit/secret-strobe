@@ -1,0 +1,37 @@
+{
+  "name": "secret-strobe",
+  "version": "1.0.0",
+  "description": "Runtime memory sanitizer for API secrets. Wraps sensitive strings in a zero-fill buffer and auto-wipes them from the heap once used or after a TTL.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "lint": "eslint index.js lib test"
+  },
+  "keywords": [
+    "secret",
+    "memory",
+    "security",
+    "sanitizer",
+    "wipe",
+    "zero-fill",
+    "heap",
+    "apikey",
+    "jwt",
+    "password",
+    "credential",
+    "privacy"
+  ],
+  "author": "Evvy Xan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
